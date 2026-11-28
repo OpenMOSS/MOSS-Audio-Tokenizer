@@ -9,9 +9,9 @@
 </p>
 
 <div align="center">
+  <a href="https://www.moss-ai.com/models/moss-tts"><img src="https://img.shields.io/badge/MOSS%20AI-Website-blue?logo=internet-explorer" alt="MOSS AI Website" /></a>
   <a href="https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer"><img src="https://img.shields.io/badge/Huggingface-Model-orange?logo=huggingface" alt="Hugging Face" /></a>
   <a href="https://modelscope.cn/models/openmoss/MOSS-Audio-Tokenizer"><img src="https://img.shields.io/badge/ModelScope-Model-7B61FF?logo=modelscope&logoColor=white" alt="ModelScope" /></a>
-  <a href="https://mosi.cn/#models"><img src="https://img.shields.io/badge/Blog-View-blue?logo=internet-explorer" alt="Blog" /></a>
   <a href="https://arxiv.org/abs/2602.10934"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv&logoColor=white" alt="arXiv" /></a>
   <br>
   <a href="https://github.com/OpenMOSS/MOSS-Audio-Tokenizer"><img src="https://img.shields.io/badge/GitHub-Repo-000000?logo=github" alt="GitHub" /></a>
@@ -20,7 +20,7 @@
 </div>
 
 ## Introduction
-This is the code for MOSS-Audio-Tokenizer presented in the [MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models](https://arxiv.org/abs/2602.10934). **MOSS-Audio-Tokenizer** is a unified discrete audio tokenizer based on the **Cat** (**C**ausal **A**udio **T**okenizer with **T**ransformer) architecture. Scaling to 1.6 billion parameters, it functions as a unified discrete interface, delivering both lossless-quality reconstruction and high-level semantic alignment.
+This is the official repository for **MOSS-Audio-Tokenizer**, released by [MOSS AI](https://www.moss-ai.com/) and [OpenMOSS](https://openmoss.ai/), as presented in [MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models](https://arxiv.org/abs/2602.10934). **MOSS-Audio-Tokenizer** is a unified discrete audio tokenizer based on the **Cat** (**C**ausal **A**udio **T**okenizer with **T**ransformer) architecture. Scaling to 1.6 billion parameters, it functions as a unified discrete interface, delivering both lossless-quality reconstruction and high-level semantic alignment.
 
 **Key Features:**
 
@@ -73,7 +73,7 @@ This repository is the official implementation of MOSS-Audio-Tokenizer.
 - [2026/4/13] 🚀 Released **MOSS-Audio-Tokenizer-Nano**, an ultra-lightweight ~20M-parameter audio tokenizer with native **48kHz stereo** input and output. The model is available on [Hugging Face](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano). For more details, please refer to the [MOSS-TTS-Nano GitHub repository](https://github.com/OpenMOSS/MOSS-TTS-Nano).
 - [2026/3/4] 🚀 Added **ONNX Runtime** and **TensorRT** inference backends for MOSS-Audio-Tokenizer, enabling high-performance deployment without PyTorch dependency. See `onnx/` and `trt/` directories for details. We also provide conversion scripts (`onnx/export_onnx.py`) for community reference.
 - [2026/2/12] 🌟 We released the technical report: **MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models**. Read the [paper](https://arxiv.org/abs/2602.10934).
-- [2026/2/10] 🎉 Released **MOSS-TTS Family**. Please refer to our [blog](https://mosi.cn/#models) for details; models and docs can be found in the [MOSS-TTS GitHub repository](https://github.com/OpenMOSS/MOSS-TTS).
+- [2026/2/10] 🎉 Released **MOSS-TTS Family**. Please refer to our [website](https://www.moss-ai.com/models/moss-tts) for details; models and docs can be found in the [MOSS-TTS GitHub repository](https://github.com/OpenMOSS/MOSS-TTS).
 - [2026/2/9] 🔥 We released code and checkpoints of MOSS-Audio-Tokenizer. Check out the [GitHub repository](https://github.com/OpenMOSS/MOSS-Audio-Tokenizer), [Hugging Face weights](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer), and [ModelScope weights](https://modelscope.cn/models/openmoss/MOSS-Audio-Tokenizer).
 
 ## Model List
