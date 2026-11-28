@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "moss-audio-tokenizer"
 version = "0.1.0"
-description = "MOSS Audio Tokenizer dependencies and utilities"
+description = "MOSS-Audio-Tokenizer dependencies and utilities"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [
-  { name = "OpenMOSS Team" }
+  { name = "OpenMOSS" }
 ]
 keywords = ["audio", "tokenizer", "transformers", "speech", "tts"]
 classifiers = [
@@ -32,7 +32,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/OpenMOSS/MOSS-Audio-Tokenizer"
-Documentation = "https://mosi.cn/#models"
+Documentation = "https://www.moss-ai.com/models/moss-tts"
 ModelScope = "https://modelscope.cn/models/openmoss/MOSS-Audio-Tokenizer"
 HuggingFace = "https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer"
 
